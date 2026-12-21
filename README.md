@@ -1,5 +1,7 @@
 # 👋 Salut, sunt Paul Murarasu Cozma
 
+## 👨‍👩‍👧‍👦 FAMILIA NOASTRĂ E ECHIPA NOASTRĂ! 👑🤖
+
 Construiesc, pas cu pas și verificat, o **echipă multi-AI** în care omul decide, iar agenții lucrează:
 
 | Rol | Cine | Ce face |
