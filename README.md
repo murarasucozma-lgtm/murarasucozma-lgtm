@@ -25,6 +25,10 @@ O fabrică locală de software cu patru agenți — **ARCHITECT → CODER → RE
 
 > Filosofia dă direcția, știința măsoară. Autonomia funcționează cel mai bine în reguli simple și clare.
 
+## 🔬 Lecția măsurată
+
+Popularitatea nu e dovadă. Un instrument intră în echipă doar după un test mic, măsurabil, cu prag de trecere stabilit înainte. Dacă nu bate măsurat, nu-l instalăm — preluăm doar principiul bun.
+
 ## 🌱 Acum învăț
 
 Python, agenți AI locali, Markdown și cum se construiește un sistem care crește fără să se încurce în el însuși.
